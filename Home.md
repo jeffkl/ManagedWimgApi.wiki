@@ -6,3 +6,6 @@ This managed API is very close to the native API [http://msdn.microsoft.com/en-u
 
 * [Apply an image](https://github.com/josemesona/ManagedWimgApi/wiki/Apply-an-Image)
 * [Using the message callback functionality for recieving progress and other information](https://github.com/josemesona/ManagedWimgApi/wiki/Message-Callbacks)
+
+# Unit tests
+The unit tests also show good examples of how to carry out operations against Windows Image files
