@@ -5,4 +5,4 @@ This managed API is very close to the native API [http://msdn.microsoft.com/en-u
 # Examples
 
 * [Apply an image](https://github.com/josemesona/ManagedWimgApi/wiki/Apply-an-Image)
-* [Using the message callback functionality for recieving progress and other information](https://github.com/josemesona/ManagedWimgApi/wiki/Using-Callbacks)
+* [Using the message callback functionality for recieving progress and other information](https://github.com/josemesona/ManagedWimgApi/wiki/Message-Callbacks)
